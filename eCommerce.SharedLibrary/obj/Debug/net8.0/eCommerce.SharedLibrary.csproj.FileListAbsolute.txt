@@ -1,0 +1,12 @@
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\bin\Debug\net8.0\eCommerce.SharedLibrary.deps.json
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\bin\Debug\net8.0\eCommerce.SharedLibrary.dll
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\bin\Debug\net8.0\eCommerce.SharedLibrary.pdb
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\obj\Debug\net8.0\eCommerce.SharedLibrary.csproj.AssemblyReference.cache
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\obj\Debug\net8.0\eCommerce.SharedLibrary.GeneratedMSBuildEditorConfig.editorconfig
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\obj\Debug\net8.0\eCommerce.SharedLibrary.AssemblyInfoInputs.cache
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\obj\Debug\net8.0\eCommerce.SharedLibrary.AssemblyInfo.cs
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\obj\Debug\net8.0\eCommerce.SharedLibrary.csproj.CoreCompileInputs.cache
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\obj\Debug\net8.0\eCommerce.SharedLibrary.dll
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\obj\Debug\net8.0\refint\eCommerce.SharedLibrary.dll
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\obj\Debug\net8.0\eCommerce.SharedLibrary.pdb
+G:\dot Net\DemoECommerceSharedLibrarySolution\eCommerce.SharedLibrary\obj\Debug\net8.0\ref\eCommerce.SharedLibrary.dll
